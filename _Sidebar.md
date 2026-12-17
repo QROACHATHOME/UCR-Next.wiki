@@ -12,6 +12,7 @@
 - [Control layout](Control-layout)
 - [Controller health check](Controller-health-check)
 - [Mouse speed and Windows pointer settings](Mouse-speed-and-Windows-pointer-settings)
+- [Keyboard: block and swap keys](Keyboard-block-and-swap-keys)
 
 **Cabinets and setups**
 - [Device slots and identical devices](Device-slots-and-identical-devices)

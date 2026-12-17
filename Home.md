@@ -20,6 +20,7 @@ per-game switching, and a `UCR.exe` that keeps your front end's launch commands 
 | [Live view](Live-view) | Watch virtual pads and every binding move while you play |
 | [Control layout](Control-layout) | Draw your panel or controller, link each control, see what it does |
 | [Controller health check](Controller-health-check) | USB report rates, jitter, drift, worn switches, USB problems, dropouts |
+| [Keyboard: block and swap keys](Keyboard-block-and-swap-keys) | Keys an emulator must not get, or should get as other keys |
 | [Mouse speed and Windows pointer settings](Mouse-speed-and-Windows-pointer-settings) | How fast a stick moves the pointer, and why Windows changes it |
 | [Device slots and identical devices](Device-slots-and-identical-devices) | Two identical spinners, swapping a stick, extra players |
 | [Background, tray and command line](Background-tray-and-command-line) | Start with Windows, tray icon, `ucrnext.exe`, launchers |
