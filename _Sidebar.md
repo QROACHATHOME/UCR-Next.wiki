@@ -13,6 +13,7 @@
 - [Controller health check](Controller-health-check)
 - [Mouse speed and Windows pointer settings](Mouse-speed-and-Windows-pointer-settings)
 - [Keyboard: block and swap keys](Keyboard-block-and-swap-keys)
+- [New profile from a game's readme](New-profile-from-a-games-readme)
 
 **Cabinets and setups**
 - [Device slots and identical devices](Device-slots-and-identical-devices)
