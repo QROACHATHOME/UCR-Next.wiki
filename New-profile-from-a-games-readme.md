@@ -31,6 +31,10 @@ One tick box per line. Operator menus, test switches, fullscreen and screenshot 
 don't want them on your panel. The profile is named after the game, and if the readme names the program
 (e.g. `chomp.exe`) the profile is only active while that program is in front.
 
+**Game name** is the name your front end (LaunchBox, BigBox…) uses for the game. It goes in the profile's Games
+list, and it's how LED-Next finds the game (below). **Platform** is optional: only needed when the same name is on
+more than one platform.
+
 ## Step 3 — check what each panel control does
 
 ![The mapping](https://raw.githubusercontent.com/wiki/QROACHATHOME/UCR-Next/images/readme-wizard-map.png)
@@ -51,6 +55,23 @@ Change any row with its list. Options at the top:
 
 **Create profile** adds the profile (unsaved, like any new profile) and opens the
 [keyboard view](Keyboard-block-and-swap-keys) on it, so you can check or fine-tune it. Press **Save** to keep it.
+
+## Lighting the buttons in LED-Next
+
+If you use [LED-Next](https://github.com/QROACHATHOME/LED-Next) 0.2.4 or later for your button lights, tick **Also light these
+buttons in LED-Next** in step 3 (it's ticked for you when LED-Next is running). UCR-Next sends the controls the game
+uses, with what each does ("push", "coin"):
+
+- LED-Next keeps them as a template, **UCR-Next: *game name***, in its Games tab.
+- When the game name matches **one** game that has **no lights of your own**, LED-Next also lights them for that game:
+  buttons red, blue, yellow… in order, start, coin and stick white, with the labels (spoken at launch if you use that).
+- No match, several matches, or lights of your own already: only the template is made — apply it to the game in
+  LED-Next's Games tab. Its status bar says which happened.
+- LED-Next not running: the lights wait in `%LOCALAPPDATA%\LED-Next\inbox` and are picked up when it starts.
+- Nothing on the panel changes when they arrive; you see them the next time the game is selected.
+
+Tip: import your panel from LED-Next in the [Control layout](Control-layout) (*Import from LED-Next…*), so both
+programs use the same control names.
 
 ## Good to know
 
